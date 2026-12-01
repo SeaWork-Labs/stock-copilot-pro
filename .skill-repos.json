@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "OpenClaw 股票分析技能，适用于美国/香港/中国A股市场，整合 QVeris 数据源（THS、Caidazi、Alpha Vantage、Finnhub、X 情感）提供行情、基本面等数据。"
+}
